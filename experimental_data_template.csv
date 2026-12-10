@@ -1,0 +1,2 @@
+initial_co2_ppm,temperature_c,humidity_pct,mof_mass_g,mof_thickness_mm,airflow_lpm,contact_time_s,final_co2_ppm,experiment_id
+1000,25,50,1.0,5.0,1.0,30,,run_001
